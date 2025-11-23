@@ -1,0 +1,31 @@
+name: finanzas
+description: Una aplicación básica de finanzas personales
+
+# Versión de la aplicación
+version: 1.0.0+1
+
+# Versión mínima de Dart
+environment:
+  sdk: '>=2.19.0 <3.0.0'
+
+# Dependencias del proyecto
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Para formatear fechas
+  intl: ^0.18.0
+
+# Dependencias de desarrollo
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Para análisis de código
+  flutter_lints: ^2.0.0
+
+# Configuración de Flutter
+flutter:
+  uses-material-design: true
+
+
