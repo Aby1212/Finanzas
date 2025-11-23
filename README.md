@@ -69,3 +69,4 @@ Ver Resumen:
 
 Haz clic en "Ver Resumen"
 Verás el total de ingresos, gastos y el balance
+"# Finanzas" 
